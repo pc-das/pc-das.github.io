@@ -241,6 +241,15 @@ section.alt .resume-item::before{background:var(--alt)}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
 .chips li{font-size:13px;background:var(--pill);color:var(--head);padding:3px 11px;border-radius:50px}
 
+/* ---------- Talks & Media ---------- */
+.media-videos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.media-photos{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px;margin:32px auto 0}
+.media-photos figure{margin:0;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 16px rgba(14,27,46,.07)}
+.media-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.media-photos figcaption{font-size:13.5px;padding:9px 12px;color:var(--ink-2)}
+@media (max-width:700px){.media-videos{grid-template-columns:1fr}}
+@media (max-width:480px){.media-photos{grid-template-columns:1fr}}
+
 /* ---------- Lab gallery ---------- */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .gallery figure{margin:0;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 16px rgba(14,27,46,.07)}
