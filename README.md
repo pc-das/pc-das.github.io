@@ -1,8 +1,8 @@
-# pcdas1993.github.io
+# pc-das.github.io
 
 Source for the academic website of **Palash Chandra Das**, Ph.D. Candidate in Geography at Texas A&M University.
 
-**Live site:** https://pcdas1993.github.io
+**Live site:** https://pc-das.github.io
 
 ## Contents
 - About, news, education and experience
