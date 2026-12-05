@@ -179,8 +179,8 @@ section.alt .resume-item::before{background:var(--alt)}
 .pf-wide:hover img,.pf-tall:hover img{transform:none}
 @media (hover:none){ /* touch screens: caption sits under these two maps so it never covers the legend */
   .pf-wide,.pf-tall{min-height:0!important}
-  .pf-wide img,.pf-tall img{position:static;height:auto}
-  .pf-wide figcaption,.pf-tall figcaption{position:relative;left:auto;right:auto;bottom:auto!important;margin:0 10px 10px}
+  .pf-item.pf-wide img,.pf-item.pf-tall img{position:static;height:auto}
+  .pf-item.pf-wide figcaption,.pf-item.pf-tall figcaption{position:relative;left:auto;right:auto;bottom:auto!important;margin:0 10px 10px}
 }
 .pf-item img{width:100%;height:100%;object-fit:contain;padding:8px;transition:transform .4s}
 .pf-item figcaption{position:absolute;left:12px;right:12px;bottom:-100%;background:rgba(255,255,255,.96);padding:12px 54px 12px 14px;border-radius:6px;border-left:3px solid var(--accent);transition:bottom .35s;box-shadow:0 4px 14px rgba(0,0,0,.12)}
@@ -286,7 +286,7 @@ footer p{margin:0}
   .pf-grid,.gallery,.skill-grid{grid-template-columns:1fr}
   .skill.wide{grid-column:auto}
   .pf-item.pf-wide,.pf-item.pf-tall{grid-column:auto;grid-row:auto;min-height:0}
-  .pf-wide img,.pf-tall img{position:static;height:auto}
+  .pf-item.pf-wide img,.pf-item.pf-tall img{position:static;height:auto}
   .news li{grid-template-columns:1fr;gap:6px}
   .news .date{justify-self:start}
   .pub,.pub.has-thumb{grid-template-columns:44px 1fr}
